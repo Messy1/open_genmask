@@ -1,0 +1,16 @@
+# Install a CUDA-compatible PyTorch build first:
+# https://pytorch.org/get-started/locally/
+torch>=2.5.1
+torchvision>=0.20.1
+
+accelerate>=1.2.0,<2
+diffusers>=0.38.0,<0.39
+transformers>=5.0.0,<6
+huggingface-hub>=1.0.0,<2
+safetensors>=0.5.0
+
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+pycocotools>=2.0.7
+tqdm>=4.65

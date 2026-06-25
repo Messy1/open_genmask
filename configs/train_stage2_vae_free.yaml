@@ -1,0 +1,40 @@
+model:
+  project_root: .
+  wan_model_path: models/Wan2.1-T2V-1.3B
+  vlm_model_path: models/Qwen2.5-VL-7B-Instruct
+  conditioning_dim: 4096
+  # Required for Stage 2. Pass the Stage 1 checkpoint with:
+  # --override model.adapter_path=/path/to/adapter.pt
+  adapter_path: null
+  adapter_hidden_dim: null
+  vae_injection: none
+  seg_a: 0.05
+  timestep_scale: 1000.0
+
+training:
+  output_dir: output/train_stage2_vae_free
+  resume: null
+  image_size: 256
+  per_device_batch_size: 8
+  gradient_accumulation_steps: 25
+  max_iterations: 8000
+  max_checkpoints: 3
+  learning_rate: 5.0e-5
+  min_learning_rate: 1.0e-5
+  save_every: 500
+  log_every: 10
+  mixed_precision: bf16
+
+data:
+  data_root_coco: data/coco
+  data_root_semantic: data
+  datasets:
+    - refcoco
+    - refcoco+
+    - refcocog
+    - ade20k
+    - coco-stuff
+    - voc
+  split_by: unc
+  max_samples: null
+  include_generation: true

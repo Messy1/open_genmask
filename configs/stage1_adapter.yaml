@@ -1,0 +1,32 @@
+model:
+  project_root: .
+  wan_model_path: models/Wan2.1-T2V-1.3B
+  vlm_model_path: models/Qwen2.5-VL-7B-Instruct
+  conditioning_dim: 4096
+  timestep_scale: 1000.0
+
+adapter:
+  in_dim: 3584
+  out_dim: 4096
+  hidden_dim: null
+
+training:
+  output_dir: output/stage1_adapter_coco
+  resume: null
+  image_size: 256
+  per_device_batch_size: 64
+  gradient_accumulation_steps: 1
+  max_iterations: 10000
+  learning_rate: 1.0e-4
+  min_learning_rate: 1.0e-5
+  weight_decay: 0.01
+  save_every: 1000
+  log_every: 10
+  mixed_precision: bf16
+  seed: 42
+
+data:
+  data_root: data/coco
+  split: train
+  max_samples: null
+  num_workers: 2

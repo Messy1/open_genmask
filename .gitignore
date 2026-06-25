@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.venv/
+.env
+
+# Local model/data/output paths.
+models
+output
+report/
+data/
+
+# Generated artifacts.
+tmp/
+*.pt
+*.pth
+*.safetensors
+*.log
+
+.DS_Store

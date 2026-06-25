@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite the original GenMask paper and acknowledge this implementation."
+title: "Open GenMask: An Unofficial GenMask Reproduction"
+type: software
+version: 0.1.0
+date-released: 2026-06-25
+authors:
+  - family-names: "Open GenMask Contributors"
+license: MIT
+preferred-citation:
+  type: article
+  title: "GenMask: Adapting DiT for Segmentation via Direct Mask Generation"
+  authors:
+    - family-names: "Yang"
+      given-names: "Yuhuan"
+    - family-names: "Zhuang"
+      given-names: "Xianwei"
+    - family-names: "Cai"
+      given-names: "Yuxuan"
+    - family-names: "Ma"
+      given-names: "Chaofan"
+    - family-names: "Bai"
+      given-names: "Shuai"
+    - family-names: "Yao"
+      given-names: "Jiangchao"
+    - family-names: "Zhang"
+      given-names: "Ya"
+    - family-names: "Lin"
+      given-names: "Junyang"
+    - family-names: "Wang"
+      given-names: "Yanfeng"
+  year: 2026
+  url: "https://arxiv.org/abs/2603.23906"
